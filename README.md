@@ -30,3 +30,31 @@ New source acknowledgements: ऋग्वेदप्रातिशाख्य
 Dr. Sowmya Krishnapur was my first teacher of Sanskrit prosody. Her Chandas course at Vyoma Samskrta Pathasala inspired me to create this interactive learning resource. I offer her my sincere gratitude.
 
 Course: [Chandas – Popular Sanskrit meters explained in simple Sanskrit](https://www.sanskritfromhome.org/course-details/chandas-7242). Acknowledged as personal teaching inspiration, not a claim of endorsement or reuse of course materials.
+
+## Version 0.5 — composition and mathematics
+
+Copy all five files (`index.html`, `verses.js`, `labs.js`, `README.md`, `REVIEW.md`) to the existing repository root. No build or network calls are necessary for the interactive lessons. Keep the teacher acknowledgement from 0.4.1.
+
+- New side-by-side consonant-cluster illustrations: कृषः / कृष्णः, कूजति / कूजन्तम्. A consonant cluster at the start of an akṣara does not alone make that akṣara guru.
+- पद्यरचना: four editable Devanagari pādas with live syllable count and ordinary weights, plus the common pathyā cadence at positions 5–7 (L-G-G in odd pādas, L-G-L in even pādas). This is a beginner's composition guide, not full śloka validation. Apply sandhi yourself; the final syllable can change as you type. Copy your draft before leaving the site; drafts are not persisted.
+- छन्दोगणितम्: stepped prastāra, naṣṭa and uddiṣṭa demonstrations (1–8 syllables), and an interactive meru (0–8 syllables). Rank is one-based with all gurus first and the leftmost syllable changing first. The modern binary interpretation is a teaching comparison, not a claim that the modern notation appears in the original text. Source: teaching slides 68–78; compare Vṛttaratnākara chapter 6 at https://www.transliteral.org/pages/z110915110220/view (TransLiteral Foundations, linked on site). Adhvayoga and the detailed historical methods of counting are deferred.
+
+### Growing the verse collection
+
+`verses.js` remains the single corpus source. Add one record per verse with `m` (specific metre), `n` (syllables per pāda, or 0 for mātrā metres), `src` (work, chapter/verse or edition), `p` (four explicitly segmented pādas), and `slide` if applicable. Preserve any editorial notes using the existing convention. Verify readings against an edition, then check the metre; a pattern match alone does not verify the text. Do not assign unidentified verses a guessed source. Do not remove earlier records or acknowledgements. The existing library and exercises draw from this corpus. Future additions should have stable IDs and explicit verification provenance.
+
+### External engines to evaluate (not incorporated)
+
+- Skrutable / skrutable-js: https://skrutable.info/ — browser-side implementation; npm lists CC-BY-SA-4.0 for skrutable-js, so review the actual package license and attribution/share-alike scope before integration. Acknowledge Tyler Neill and the JavaScript contributors.
+- Vidyut Chandas (Ambuda): https://github.com/ambuda-org/vidyut/tree/main/vidyut-chandas — MIT project; experimental Rust classifier. Evaluate browser/WASM feasibility and accuracy.
+- Chandojñānam / chanda: https://github.com/hrishikeshrt/chanda — Python; broad metre coverage, exact and fuzzy matching; verify library and data licenses separately.
+- Sanskrit Chandas: https://github.com/sanskrit/chandas — Python classifier, earlier work of the Sanskrit programmers community.
+
+Use independent engine results as a cross-check, compare against verified examples, and disclose differences. No external source code or data imported into 0.5.
+
+## Version 0.5.1 — पद्यरचना
+
+- श्लोकः (अनुष्टुप्) is the default composition template. The common cadence is a guide rather than the name of the metre. The helper also checks the ordinary restrictions on syllables 2–3 and the even-pāda opening gaṇa. Deviations from the common odd-pāda cadence are flagged for further vipulā review, not automatically rejected.
+- Optional composition templates: उपजातिः (11 syllables, first position variable; the completed verse is checked for a mixture of Indravajrā and Upendravajrā) and भुजङ्गप्रयातम् (12 syllables, four ya-gaṇas).
+- Each mode has a worked example and a separate in-memory draft. Drafts are not retained after reload. Apply sandhi yourself.
+- For śloka rules see A. A. Macdonell, [Metre in Classical Sanskrit](https://ancient-buddhist-texts.net/Textual-Studies/Prosody-Articles/Macdonell-Sanskrit.htm). Metre definitions are from the Vṛttaratnākara tradition and the original teaching slides. No external code imported.

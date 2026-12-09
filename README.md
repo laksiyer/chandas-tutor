@@ -12,3 +12,7 @@ The site uses locally installed Krishna Sanskrit, Noto Serif Devanagari, Nirmala
 
 ## Version 0.2
 Laghu uses muted forest green; guru uses oxblood maroon. A monochrome toggle preserves the weight symbols. Five interactive rule comparisons, one/two-mātrā bars, a full-pāda exercise with feedback, and a lesson-position indicator are included. The on-site Sources & acknowledgements section credits the teaching slides and Sanskrit Wikisource contributors; GRETIL catalogue credits are listed as further reading, not imported content. No third-party site code, imagery or recordings are used. Browser interaction tests used the HTML loaded in Chromium; direct file navigation is restricted in the test environment. Mobile layout checked at 390px.
+
+## Version 0.3
+
+Sanskrit-first UI; English is hidden by default and can be enabled from the header. Font-size controls, clearer SVG weight signs with ल/गु labels, and a searchable 49-entry पद्यसङ्ग्रहः with progressive reveal, gaṇa grouping, pāda selection, and illustrative timed highlighting. Full-pāda practice uses a larger pool of examples passing the ordinary pattern/count check. `verses.js` stores the new corpus separately for future review. Keep it beside `index.html`. See REVIEW.md for provisional readings and limitations. To publish, copy the four files to your repository root, commit, and push. No build required.

@@ -49,3 +49,7 @@ Composition now defaults to श्लोकः (अनुष्टुप्), wi
 ## Version 0.6
 
 The standalone analyser is a limited ordinary-rule matcher, not an independent textual verification. Corpus regression: 46 of 49 entries returned the stored metre among their candidates (including qualified śloka and mātrā-count candidates); the three image-derived entries labelled आर्या-परिवारः, विपुला and चपला did not match and remain outside current classification coverage. This measures agreement with the existing teaching collection, not accuracy on a held-out corpus. No third-party source code was integrated. Classical Sanskrit Devanagari only, explicit pāda boundaries, ordinary rules; yati, vipulā, optional special consonant-cluster cases and mātrā-gaṇa rules are not fully checked. Links and attribution: https://skrutable.info/ (Tyler Neill); https://sanskrit.iitk.ac.in/jnanasangraha/chanda/ (Hrishikesh Terdalkar and Arnab Bhattacharya, IIT Kanpur). Tests in Chromium with local scripts embedded in the test page because direct file navigation is restricted in this environment: 12 sections, example Mandākrāntā, śloka/upajāti/bhujaṅgaprayāta/āryā/gīti, invalid Latin input, final-weight toggle, वक्रता and क्रियते, mobile width 390px. No JS errors. Deployment not tested.
+
+## Version 0.6.1
+
+Personal teacher dedication expanded at the author’s request. Official IIT Bombay profile and Vyoma course links checked. No changes to verse data, lesson logic, metrical analysis or mathematics. The काव्यम् motif is ornamental, not a phonetic derivation.

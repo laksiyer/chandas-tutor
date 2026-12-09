@@ -1,4 +1,4 @@
-# छन्दोदीपिका | Chandas Tutor 0.2
+# छन्दोदीपिका | Chandas Tutor 0.6.1
 
 A small offline-first teaching site. Open `index.html` directly in a browser, or publish this folder as a GitHub Pages repository. No build, dependencies, account, or internet connection is required for the lessons. Textual-reference links are external. The site is not yet published.
 
@@ -66,3 +66,16 @@ Copy all six files (`index.html`, `verses.js`, `labs.js`, `identify.js`, `README
 The matcher compares ordinary syllable weights against 15 fixed varṇa patterns, checks mixed Indravajrā/Upendravajrā upajāti, and reports eight-syllable śloka candidates with qualified cadence feedback. Āryā-family results are **mātrā-count candidates only**, not full jāti validation. Optional final guru is tested both ways. The displayed weight/gaṇa and numbered mātrā diagrams can be inspected separately. Yati, special optional clusters, vipulā, all mātrā-gaṇa constraints, and metres outside the database are not validated. The linked Skrutable and Chandojñānam tools offer broader analysis; their developers are acknowledged and no code is imported. The लघु–गुरु lesson now illustrates वक्रता and क्रियते explicitly, explaining why the cluster affects the preceding short vowel. All previous composition, practice, mathematics, and anthology sections and the teacher acknowledgement are preserved.
 
 Future capstone: a visual edition of Piṅgala's छन्दःसूत्रम् in the spirit of an illustrated Euclid. Distinguish each original sūtra from traditional commentary and modern visual interpretation; include animated prastāra, naṣṭa, uddiṣṭa, combinatorial counts, and the remaining traditional procedures. This is intentionally deferred until after teacher/student feedback.
+
+## Version 0.6.1 — गुरुस्मरणम्
+
+A separate, visible Sanskrit-first tribute to all four teachers, linked from the header.
+
+- **शारदामहोदया** — यस्याः पाठनं विना काव्यस्य **क**कारोऽपि मया न ज्ञायेत।
+- **[रामण्णवर्याः](https://ctiks.iitb.ac.in/people/k-ramasubramanian)** — येषां प्रेरणया काव्यस्य **आ**स्वादनकला मया अधिगता।
+- **नरेशमहोदयः** — यस्य प्रोत्साहनेन **वा**ङ्मयस्य वैपुल्यम् अनुभवामि।
+- **[सौम्या कृष्णपुर् महोदया](https://www.sanskritfromhome.org/course-details/chandas-7242)** — **य**या छन्दसां जगति मम प्रवेशः सुकरः कृतः।
+
+एतान् सर्वान् गुरून् सादरं प्रणमामि। इयं छन्दोदीपिका तेषां चरणेषु सादरं समर्पिता।
+
+The earlier Vyoma course acknowledgement is retained in substance. These personal acknowledgements do not imply endorsement. All lesson, corpus, composition and analyser code remains unchanged.

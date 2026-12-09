@@ -53,3 +53,7 @@ The standalone analyser is a limited ordinary-rule matcher, not an independent t
 ## Version 0.6.1
 
 Personal teacher dedication expanded at the author’s request. Official IIT Bombay profile and Vyoma course links checked. No changes to verse data, lesson logic, metrical analysis or mathematics. The काव्यम् motif is ornamental, not a phonetic derivation.
+
+## Version 0.6.2
+
+गुरुस्मरणम् is a collapsible section, closed by default. The header link opens it and navigates to it. All dedication text and teacher links are preserved. No lesson or analysis logic changed.

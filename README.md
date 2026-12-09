@@ -1,4 +1,4 @@
-# छन्दोदीपिका | Chandas Tutor 0.6.1
+# छन्दोदीपिका | Chandas Tutor 0.6.2
 
 A small offline-first teaching site. Open `index.html` directly in a browser, or publish this folder as a GitHub Pages repository. No build, dependencies, account, or internet connection is required for the lessons. Textual-reference links are external. The site is not yet published.
 
@@ -79,3 +79,7 @@ A separate, visible Sanskrit-first tribute to all four teachers, linked from the
 एतान् सर्वान् गुरून् सादरं प्रणमामि। इयं छन्दोदीपिका तेषां चरणेषु सादरं समर्पिता।
 
 The earlier Vyoma course acknowledgement is retained in substance. These personal acknowledgements do not imply endorsement. All lesson, corpus, composition and analyser code remains unchanged.
+
+## Version 0.6.2
+
+गुरुस्मरणम् is a collapsible section, closed by default. The header link opens it and navigates to it. All dedication text and teacher links are preserved. No lesson or analysis logic changed.

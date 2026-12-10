@@ -57,3 +57,15 @@ Personal teacher dedication expanded at the author’s request. Official IIT Bom
 ## Version 0.6.2
 
 गुरुस्मरणम् is a collapsible section, closed by default. The header link opens it and navigates to it. All dedication text and teacher links are preserved. No lesson or analysis logic changed.
+
+## Version 0.6.3
+
+Added introductory Vedic diagrams for common stanza shapes only (24, 28, 32, 36, 40, 44, 48 syllables), with a manual syllable division for Ṛgveda 1.1.1. No new Vedic analysis algorithm; accent-aware parsing, metrical restoration, cadence, yati and variants await separate review. See Piṅgala chapter 2 and the Ṛgvedaprātiśākhya. Colours of the stanza diagrams denote alternating pādas, not laghu/guru. Replaced inaccessible Chandojñānam interface link with Sanskrit metres by Shreevatsa R, preserving the Chandojñānam source repository and attribution. Website landing page was accessible at review time; external form submission not tested. No external code reused.
+
+## Version 0.6.4
+
+Added a prominent Sanskrit-first clarification of the distinction between basic Vedic metre classification and full quantitative scansion; English remains optional. See README references. No change to examples, diagrams, analyser or other lesson logic.
+
+## Version 0.6.5
+
+Composition templates reuse the existing library's definitions and select four-pāda examples that agree with the ordinary scanner. Existing readings and editorial notes are retained; there is no independent textual or philological verification in this revision. A dropdown groups the 17 options by syllable count. Tested all 68 example pādas (ordinary length and weight checks), short and overlong input in each template, clearing, independent in-session drafts, all 13 sections, and the 21-syllable template at 390px viewport (no horizontal page overflow) in Chromium with the local scripts embedded. No JavaScript errors in these checks. Deployed site not tested. Yati is informational, full vipulā and special cluster rules remain incomplete, grammar and meaning are not checked, and mātrā composition is deferred. The Vedic introduction and analyser are unchanged.

@@ -1,4 +1,4 @@
-# छन्दोदीपिका | Chandas Tutor 0.6.2
+# छन्दोदीपिका | Chandas Tutor 0.6.5
 
 A small offline-first teaching site. Open `index.html` directly in a browser, or publish this folder as a GitHub Pages repository. No build, dependencies, account, or internet connection is required for the lessons. Textual-reference links are external. The site is not yet published.
 
@@ -83,3 +83,21 @@ The earlier Vyoma course acknowledgement is retained in substance. These persona
 ## Version 0.6.2
 
 गुरुस्मरणम् is a collapsible section, closed by default. The header link opens it and navigates to it. All dedication text and teacher links are preserved. No lesson or analysis logic changed.
+
+## Version 0.6.3 — Vedic introduction and external references
+
+A new वैदिकच्छन्दांसि introductory lesson presents the seven standard Vedic stanza shapes with expandable pāda diagrams, and a counted example of Ṛgveda 1.1.1 (accented text consulted at https://vedshala.org/rigveda/1/1/1). These are syllable boxes, not mātrās. They describe common shapes, not all variants. Full Vedic scansion is a separate future task: study Piṅgala and the Ṛgvedaprātiśākhya, classify attested variants, preserve svara and source readings, and distinguish metrical reconstruction from saṃhitā and pada recitations. The existing classical analyser remains unchanged.
+
+The live Chandojñānam link is replaced by Shreevatsa R's Sanskrit metres (https://sanskritmetres.appspot.com/), whose repository https://github.com/shreevatsa/sanskrit is GPL-2.0. The Chandojñānam research repository and credit are retained. Skrutable remains linked. No third-party code imported. Review licensing before any future reuse.
+
+Illustrated Piṅgala remains a major project, including Vedic chapters rather than only the mathematics. Expand the verse anthology incrementally from Nītiśataka and other verified texts.
+
+## Version 0.6.4 — Vedic metre distinction
+
+The Vedic introduction now explicitly distinguishes basic classification by pāda and syllable counts from classical fixed laghu–guru and gaṇa patterns. No complete laghu–guru pattern is needed for basic classification; Vedic cadence and rhythm nevertheless have quantitative constraints. See A. A. Macdonell, [Vedic metre](https://ancient-buddhist-texts.net/Textual-Studies/Prosody-Articles/Macdonell-Vedic.htm), and [Jamison and Brereton, Metrics](https://vishvasa.github.io/vedAH_Rk/shAkalam/saMhitA/meta/articles/jamison_brereton/intro/07_Language_and_Poetics/E_Metrics/). No analyser or verse data changed.
+
+## Version 0.6.5 — पद्यरचना expanded
+
+The composition workshop now supports 17 choices: śloka, upajāti and the 15 fixed-pattern metres already in the library. Select a metre in the dropdown grouped by syllables per pāda. Each has an example, live syllable counts and weight feedback, independent in-session drafts, and existing source definitions. Yati positions are displayed where recorded in the library but not validated. Āryā-family and other mātrā metres require a separate composition engine.
+
+**Next major undertaking: पिङ्गलचित्रदीपिका.** Develop a figure-first, Sanskrit-first treatment of Piṅgala's Chandaḥsūtra, with original sūtras and Halāyudha's commentary separately accessible; identify the source of each algorithm, distinguish historical content from modern mathematical interpretations, include Vedic metres, and retain the current classical/ Vedic distinction. Begin with visual prastāra, naṣṭa and uddiṣṭa, then the remaining pratyayas and the other chapters. Expand the anthology gradually from Nītiśataka rather than importing unreviewed text.

@@ -127,3 +127,12 @@ Text source: [Sanskrit Documents, Ṛgveda](https://sanskritdocuments.org/doc_ve
 - Source: user-supplied Vratimangala printed pp. 24–44 and linked Sanskrit Documents accented Rigveda; AV 6.1.1 from Poorvam, TB 3.11.6 from yajurveda.sanatana.in; RV 8.63.1 from Narsalay p. 71.
 - 17 new examples explicitly flagged for editorial review (written count differs from target or pāda-sandhi/reference issue); 3.45 lacks accents. No full independent Anukramani or printed accented recension collation; do not treat this as a critical edition.
 - Corrected RV references 10.126.1 (3.31), 4.10.6 (3.46), 10.172.3–4 (3.43 in digital numbering).
+
+
+## v0.8.0 — Vedic atlas and Chapter 4
+- Main वैदिकच्छन्दांसि lesson includes a searchable वैदिकच्छन्दोमञ्जूषा (all 53 Chapter 3 records and 5 additional Chapter 4 examples visible initially). Family selectors and the 8-row numerical table from Chapter 2 filter the same shared data, without hiding individual mantras.
+- 15 extended Vedic metre classes (48–104 syllables) with reference leads from Vrati-mangala, printed pp. 46–51. Some small-print references remain provisional.
+- Chapter 4: 53 sūtras transcribed provisionally from the supplied 1968 Vrati-mangala, pp. 46–82; study, visual recall and order recall; the seven opening rules finish the Vedic section. The rest introduces classical mātrā metrics.
+- The 30/27 mātrā Āryā bands show the shortened sixth group in the latter half; figures are teaching aids, not a complete validation engine.
+- Additional accented witnesses: Vedshala (RV 1.106.1, 2.22.1, 2.22.3, 10.133.1), Vedic Heritage Portal (RV 4.1.2); cite each record.
+- The scanned source book is not bundled. Archive source links remain.

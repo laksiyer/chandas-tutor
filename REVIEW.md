@@ -93,3 +93,11 @@ JavaScript syntax and local embedded Chromium tests passed: all 27 example place
 - Source: user-supplied Vratimangala printed pp. 24–44 and linked Sanskrit Documents accented Rigveda; AV 6.1.1 from Poorvam, TB 3.11.6 from yajurveda.sanatana.in; RV 8.63.1 from Narsalay p. 71.
 - 17 new examples explicitly flagged for editorial review (written count differs from target or pāda-sandhi/reference issue); 3.45 lacks accents. No full independent Anukramani or printed accented recension collation; do not treat this as a critical edition.
 - Corrected RV references 10.126.1 (3.31), 4.10.6 (3.46), 10.172.3–4 (3.43 in digital numbering).
+
+
+## v0.8.0 review
+- The new 53-sūtra text is a provisional transcription, not a critically collated text; marked readings and brief explanations require teacher review.
+- The five new long-metre examples preserve the sourced accent signs; some editorial pāda divisions and their counts differ from nominal metre labels, especially RV 2.22.3 (commentary calls it atiśakvarī, another witness calls it svarāṭ-śakvarī). Do not force agreement.
+- Ten other long-metre classes have source-reference leads, not complete accented illustrated examples. Some source numerals are unclear; verify before relying on them.
+- The new classical diagrams are conceptual; complete textual examples, full rule-by-rule interpretation and validators for the mātrā families are still pending. Earlier example review flags are retained.
+- The atlas is based on a shared static dataset, not a comprehensive Anukramaṇī database.

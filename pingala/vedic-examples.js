@@ -368,7 +368,8 @@ const vedicExamples = [
       ]
     ],
     "source": "https://sanskritdocuments.org/doc_veda/r01.html",
-    "partial": false
+    "partial": false,
+    "vrati": 24
   },
   {
     "ref": "8.84.1",
@@ -419,7 +420,8 @@ const vedicExamples = [
       ]
     ],
     "source": "https://sanskritdocuments.org/doc_veda/r08.html",
-    "partial": false
+    "partial": false,
+    "vrati": 25
   },
   {
     "ref": "4.10.1",
@@ -473,7 +475,8 @@ const vedicExamples = [
       ]
     ],
     "source": "https://sanskritdocuments.org/doc_veda/r04.html",
-    "partial": false
+    "partial": false,
+    "vrati": 25
   },
   {
     "ref": "6.16.1",
@@ -575,7 +578,8 @@ const vedicExamples = [
       ]
     ],
     "source": "https://sanskritdocuments.org/doc_veda/r01.html",
-    "partial": false
+    "partial": false,
+    "vrati": 26
   },
   {
     "ref": "1.79.4",
@@ -634,7 +638,8 @@ const vedicExamples = [
       ]
     ],
     "source": "https://sanskritdocuments.org/doc_veda/r01.html",
-    "partial": false
+    "partial": false,
+    "vrati": 28
   },
   {
     "ref": "5.53.5",
@@ -692,7 +697,8 @@ const vedicExamples = [
       ]
     ],
     "source": "https://sanskritdocuments.org/doc_veda/r05.html",
-    "partial": false
+    "partial": false,
+    "vrati": 27
   },
   {
     "ref": "7.66.16",
@@ -887,7 +893,8 @@ const vedicExamples = [
       ]
     ],
     "source": "https://sanskritdocuments.org/doc_veda/r08.html",
-    "partial": false
+    "partial": false,
+    "vrati": 31
   },
   {
     "ref": "1.1.8",
@@ -939,7 +946,8 @@ const vedicExamples = [
       ]
     ],
     "source": "https://sanskritdocuments.org/doc_veda/r01.html",
-    "partial": false
+    "partial": false,
+    "vrati": 44
   },
   {
     "ref": "1.15.2",
@@ -1209,6 +1217,269 @@ const vedicExamples = [
       ]
     ],
     "source": "https://sanskritdocuments.org/doc_veda/r01.html",
-    "partial": false
+    "partial": false,
+    "vrati": 35
+  },
+  {
+    "ref": "4.9.1",
+    "name": "वाराही · ऋग्वैदिकदृष्टान्तः",
+    "rules": [
+      13
+    ],
+    "padas": [
+      "अग्ने॑ मृ॒ळ म॒हाँ",
+      "अ॑सि॒ य ई॒मा दे॑व॒युं जन॑म्",
+      "इ॒येथ॑ ब॒र्हिरा॒सद॑म्"
+    ],
+    "expected": [
+      6,
+      10,
+      8
+    ],
+    "note": "व्रतिमङ्गलायां वाराह्याः उदाहरणम्। अत्र लिखितस्वराक्षरगणनायां ६ + १० + ८ इति दृश्यते। वृत्तिकारः अन्तिमपादस्य पूरणं निर्दिशति। द्वितीयपादस्य नवाक्षरत्वं पुनः परीक्ष्यम्।",
+    "basis": "",
+    "rest": null,
+    "cells": [
+      [
+        "अ",
+        "ग्ने॑",
+        "मृ॒",
+        "ळ",
+        "म॒",
+        "हाँ"
+      ],
+      [
+        "अ॑",
+        "सि॒",
+        "य",
+        "ई॒",
+        "मा",
+        "दे॑",
+        "व॒",
+        "युं",
+        "ज",
+        "न॑म्"
+      ],
+      [
+        "इ॒",
+        "ये",
+        "थ॑",
+        "ब॒",
+        "र्हि",
+        "रा॒",
+        "स",
+        "द॑म्"
+      ]
+    ],
+    "source": "https://vedicheritage.gov.in/samhitas/rigveda/shakala-samhita/rigveda-shakala-samhita-mandal-04-sukta-009/",
+    "partial": false,
+    "sourceName": "ऋग्वेदः",
+    "vrati": 25
+  },
+  {
+    "ref": "3.11.20",
+    "name": "वाराही · तैत्तिरीयदृष्टान्तः",
+    "rules": [
+      13
+    ],
+    "padas": [
+      "वी॒तँ स्तु॑केस्तुके",
+      "यु॒वम॒स्मासु॒ निय॑च्छतम्",
+      "प्रप्र॑ य॒ज्ञप॑तिन्तिर"
+    ],
+    "expected": [
+      6,
+      9,
+      8
+    ],
+    "note": "व्रतिमङ्गलायां द्वितीयम् उदाहरणम्। संहितायाम् अन्तिमपादे अष्टौ अक्षराणि। वृत्तिकारस्य व्यूहविधिना एकम् अक्षरम् अधिकं गणनीयम्।",
+    "basis": "",
+    "rest": null,
+    "cells": [
+      [
+        "वी॒",
+        "तँ",
+        "स्तु॑",
+        "के",
+        "स्तु",
+        "के"
+      ],
+      [
+        "यु॒",
+        "व",
+        "म॒",
+        "स्मा",
+        "सु॒",
+        "नि",
+        "य॑",
+        "च्छ",
+        "तम्"
+      ],
+      [
+        "प्र",
+        "प्र॑",
+        "य॒",
+        "ज्ञ",
+        "प॑",
+        "ति",
+        "न्ति",
+        "र"
+      ]
+    ],
+    "source": "https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/11_hotR-hRdayam/",
+    "partial": false,
+    "sourceName": "तैत्तिरीयारण्यकम्",
+    "vrati": 25,
+    "restNote": {
+      "label": "प्र → पर",
+      "counts": [
+        6,
+        9,
+        9
+      ],
+      "note": "व्रतिमङ्गला, पृ. २६। प्र इत्यस्य पर इति व्यूहेन एकाक्षरवृद्धिः। एषा छन्दोगणना, न पाठपरिवर्तनम्।"
+    }
+  },
+  {
+    "ref": "1.175.1",
+    "name": "न्यङ्कुसारिणी · स्कन्धोग्रीवी · उरोबृहती",
+    "rules": [
+      28,
+      29,
+      30
+    ],
+    "padas": [
+      "मत्स्यपा॑यि ते॒ महः॒",
+      "पात्र॑स्येव हरिवो मत्स॒रो मदः॑",
+      "वृषा॑ ते॒ वृष्ण॒ इंदु॑र्",
+      "वा॒जी स॑हस्र॒सात॑मः"
+    ],
+    "expected": [
+      7,
+      12,
+      7,
+      8
+    ],
+    "note": "व्रतिमङ्गलायां मत्स्य इत्यत्र मत्सिय्, वृष्ण इत्यत्र वृषण इति पूरणेन प्रथमस्तृतीयश्च पादौ अष्टाक्षरौ भवतः। द्वितीयः पादः जागतः।",
+    "basis": "",
+    "rest": null,
+    "cells": [
+      [
+        "म",
+        "त्स्य",
+        "पा॑",
+        "यि",
+        "ते॒",
+        "म",
+        "हः॒"
+      ],
+      [
+        "पा",
+        "त्र॑",
+        "स्ये",
+        "व",
+        "ह",
+        "रि",
+        "वो",
+        "म",
+        "त्स॒",
+        "रो",
+        "म",
+        "दः॑"
+      ],
+      [
+        "वृ",
+        "षा॑",
+        "ते॒",
+        "वृ",
+        "ष्ण॒",
+        "इं",
+        "दु॑र्"
+      ],
+      [
+        "वा॒",
+        "जी",
+        "स॑",
+        "ह",
+        "स्र॒",
+        "सा",
+        "त॑",
+        "मः"
+      ]
+    ],
+    "source": "https://sri-aurobindo.co.in/workings/matherials/rigveda/01/01-175.htm",
+    "partial": false,
+    "sourceName": "ऋग्वेदः",
+    "vrati": 31,
+    "restNote": {
+      "label": "मत्स्य → मत्सिय् · वृष्ण → वृषण",
+      "counts": [
+        8,
+        12,
+        8,
+        8
+      ],
+      "note": "व्रतिमङ्गला, पृ. ३१। स्वरयुक्तः संहितापाठः उपरि यथावत् रक्षितः।"
+    }
+  },
+  {
+    "ref": "4.1.8",
+    "name": "शङ्कुमती · तैत्तिरीयदृष्टान्तः",
+    "rules": [
+      55
+    ],
+    "padas": [
+      "ति॒स्रो दे॒वीर्ब॒र्हि",
+      "रेदꣳ स॑द॒न्त्विडा॒",
+      "सर॑स्वती॒ भार॑ती",
+      "म॒ही गृ॑णा॒ना"
+    ],
+    "expected": [
+      6,
+      6,
+      7,
+      5
+    ],
+    "note": "वृत्तिकारः ६ + ६ + ६ + ५ इति लक्षणं वदति। अस्मिन् मन्त्रे तृतीयपादे सप्त अक्षराणि सन्ति इत्यपि स एव स्पष्टं लिखति। अतः लिखिताक्षरगणना ६ + ६ + ७ + ५ इति दर्शिता।",
+    "basis": "",
+    "rest": null,
+    "cells": [
+      [
+        "ति॒",
+        "स्रो",
+        "दे॒",
+        "वीर्",
+        "ब॒",
+        "र्हि"
+      ],
+      [
+        "रे",
+        "दꣳ",
+        "स॑",
+        "द॒",
+        "न्त्वि",
+        "डा॒"
+      ],
+      [
+        "स",
+        "र॑",
+        "स्व",
+        "ती॒",
+        "भा",
+        "र॑",
+        "ती"
+      ],
+      [
+        "म॒",
+        "ही",
+        "गृ॑",
+        "णा॒",
+        "ना"
+      ]
+    ],
+    "source": "https://yajurveda.sanatana.in/ts/anuvaka/4/1/8/",
+    "partial": false,
+    "sourceName": "तैत्तिरीयसंहिता",
+    "vrati": 42
   }
 ];

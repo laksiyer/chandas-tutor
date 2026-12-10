@@ -136,3 +136,8 @@ Text source: [Sanskrit Documents, Ṛgveda](https://sanskritdocuments.org/doc_ve
 - The 30/27 mātrā Āryā bands show the shortened sixth group in the latter half; figures are teaching aids, not a complete validation engine.
 - Additional accented witnesses: Vedshala (RV 1.106.1, 2.22.1, 2.22.3, 10.133.1), Vedic Heritage Portal (RV 4.1.2); cite each record.
 - The scanned source book is not bundled. Archive source links remain.
+
+## v0.8.1 — Long Vedic metre examples
+- All 15 long classes (जगती to उत्कृतिः, 48–104) have an illustrated example record, adding 10 to the previous 58 atlas records (68 total). Each example is visible in the atlas; the same records are used by Piṅgala chapter 4. Staircase links jump to the corresponding example.
+- New examples follow the 1968 व्रतिमङ्गला, printed pp. 46–50, using accented witnesses from Sanskrit Documents (RV 1.136.2, 1.133.6, 1.127.6), Vishvasa (VS 28.19, TA 10, TB 2.6.11 and 2.6.14), Vaidhika Dharma (TA 4), Stotrams (TB 3.6.14), and Dharmartha (VS 21.43). Individual links and full source readings are in the cards. Corrected the VS reference from 28.16 to 28.19. Anuvāka numbering in TA differs across editions.
+- The quoted portion of a longer ritual formula is labelled; the complete digital witness can be expanded separately. The divisions are editorial; counts are written-vowel counts, not definitive metrical restorations. No invented accents or forced restoration. All ten records remain marked for teacher review; eight have written counts different from the traditional total.

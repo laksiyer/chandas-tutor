@@ -86,3 +86,10 @@ JavaScript syntax and local embedded Chromium tests passed: all 27 example place
 - Four accented examples added: RV 4.9.1 (वाराही, traditional attribution but written 6+10+8; division unresolved), TA 3.11.20 (6+9+8, commentary's metrical व्यूहः separately shown), RV 1.175.1 (न्यङ्कुसारिणी, 7+12+7+8, restored 8+12+8+8), TS 4.1.8 (शङ्कुमती, commentary acknowledges extra syllable, actual 6+6+7+5).
 - 48 sūtra-level reference notes, not a completed transcription; references needing exact identification explicitly flagged. Printed page links are based on Archive scan offset. No full scan or modern commentary reproduced.
 - Accent text from linked digital witnesses; manually divided for counting; no alteration to transmitted text. The existing 20 examples remain otherwise unchanged. Independent Anukramaṇī verification and printed text collation remain outstanding.
+
+
+## v0.7.3 — Chapter 3 example coverage (teacher review)
+- 53 example records covering 60 of 66 sūtras; all 53 definitions 3.8–3.60 now have a card, including 3.45 with the unaccented commentary quotation only. Other sūtras concern ambiguity and traditional associations.
+- Source: user-supplied Vratimangala printed pp. 24–44 and linked Sanskrit Documents accented Rigveda; AV 6.1.1 from Poorvam, TB 3.11.6 from yajurveda.sanatana.in; RV 8.63.1 from Narsalay p. 71.
+- 17 new examples explicitly flagged for editorial review (written count differs from target or pāda-sandhi/reference issue); 3.45 lacks accents. No full independent Anukramani or printed accented recension collation; do not treat this as a critical edition.
+- Corrected RV references 10.126.1 (3.31), 4.10.6 (3.46), 10.172.3–4 (3.43 in digital numbering).

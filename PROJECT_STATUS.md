@@ -1,6 +1,6 @@
 # PROJECT_STATUS.md — छन्दोदीपिका
 
-**Checkpoint:** 2026-12-15 | Latest prepared release: **v0.8.2** (mātrā study and example atlas, teacher-review draft). Deployment/working-tree version is not verified. Read AGENTS.md, README.md and REVIEW.md before resuming.
+**Checkpoint:** 2026-12-15 | Latest prepared release: **v0.8.3** (mātrā study and example atlas, teacher-review draft). Deployment/working-tree version is not verified. Read AGENTS.md, README.md and REVIEW.md before resuming.
 
 ## Current implementation
 - Static site: `index.html`, `verses.js` (49-entry classical library), `labs.js`, `identify.js`, `vedic-atlas.js`, `vedic-atlas.css`.
@@ -32,3 +32,6 @@
 - Corrected Āryāgīti from erroneous 34+34 to 32+32. Distinguish Vratimaṅgalā's eight groups and Kedāra's seven + two final gurus. Corrected cūlikā explanation to 27L+G and 29L+G.
 - NEXT: Finish all outstanding Vratimaṅgalā examples, audit every source transcription against pp. 54–82 and all reported count/gaṇa discrepancies; add explicit yati and word-boundary checks, detailed Vaitālīya and Mātrāsamaka positional rules. Use full examples from the Vikramārkacaritam collection after its text is available; live URL inaccessible in this session. Add Mūka's or other intended Āryāśataka once edition selected and metrical checks done. Do not confuse different texts bearing that title. Then resume Chapter 5.
 - Actual supplied PDF is 286 pages (later mathematical material present); earlier statement about truncation in Chapter 6 arose from 150-page preview.
+
+## v0.8.3 typography patch
+Mātrā reader uses the main site font stack, 20px desktop / 17px mobile base size, 1.7em verses, and enlarged syllable tiles. Shared CSS also applies in Piṅgala. No verse data or scansion rules changed.

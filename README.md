@@ -144,3 +144,6 @@ Text source: [Sanskrit Documents, Ṛgveda](https://sanskritdocuments.org/doc_ve
 
 ## v0.8.2 — मात्राछन्दोमञ्जूषा (teacher-review draft)
 New shared study module, full example browser and basic Āryā-family scanner. 32 records (21 Vratimaṅgalā page-linked working transcriptions, 10 Kedāra supplementary definition verses, 1 Viṣṇuṣaṭpadī). 34/40 of 4.14–53 have related whole-verse records; all 40 have page leads. Remaining source examples, textual collation, full yati/word-boundary and non-Āryā positional validation remain unfinished. The displayed total is computed, not forced. Source readings with count mismatch or unclear text are provisional; do not treat as a critical edition. No scans bundled; check publication rights for modern commentary examples before public distribution. Kedāra text witness: https://sa.wikisource.org/wiki/वृत्तरत्नाकरः/अध्यायः_२ (ancient text; digital source credited). Āryāgīti corrected to 32+32, not 34+34. Cūlikā interpretation corrected per printed p. 81. User's Vikramārkacaritam live link did not load; no verses attributed to it. Āryāśataka source links provided; no verses imported yet. Actual mounted source PDF has 286 pages.
+
+## Version 0.8.3
+Typography-only patch: restore the main reader’s larger Devanagari font hierarchy to the mātrā page and shared example cards. No verse text or logic changed.

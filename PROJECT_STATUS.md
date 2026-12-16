@@ -41,3 +41,7 @@ Mātrā reader uses the main site font stack, 20px desktop / 17px mobile base si
 - Next: finish primary-source transcription, yati checks (especially v-149) and Āryāśataka examples; then chapter 5. Preserve shared database, source distinctions and large Sanskrit fonts.
 
 Testing: independent Python phoneme-stream scan and existing JavaScript scanner agree on all 30 requested occurrences (including the irregular v-276). All 345 records also screened for three cadence signatures, yielding only the four listed matches. Local Chromium with embedded repository assets: 62 mātrā cards, source filter 30, Gīti filter 23, audit 34, classification exercise reveal/next, main anthology 79 and shared Piṅgala rendering passed; no page errors; one example checked at 390px with zero horizontal overflow. Direct local HTTP access blocked; deployed GitHub Pages not tested.
+
+
+## v0.9.0 — Chapter 5 working edition
+44 draft sūtra records added to study, visual recall and sequential recall (194 records across five chapters). All Chapter 5 readings, explanations, diagrams and page anchors require full Vratimaṅgalā collation; see CHAPTER5_REVIEW.md. Two supplementary Vavilla verse cards; no complete traditional example transcription yet. Next: verify Chapter 5 and add source verses, then Chapters 6–8.

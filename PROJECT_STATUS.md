@@ -1,6 +1,6 @@
 # PROJECT_STATUS.md — छन्दोदीपिका
 
-**Checkpoint:** 2026-12-15 | Latest prepared release: **v0.8.3** (mātrā study and example atlas, teacher-review draft). Deployment/working-tree version is not verified. Read AGENTS.md, README.md and REVIEW.md before resuming.
+**Checkpoint:** 2026-12-16 | Latest prepared release: **v0.8.4** (mātrā study and example atlas, teacher-review draft). Deployment/working-tree version is not verified. Read AGENTS.md, README.md and REVIEW.md before resuming.
 
 ## Current implementation
 - Static site: `index.html`, `verses.js` (49-entry classical library), `labs.js`, `identify.js`, `vedic-atlas.js`, `vedic-atlas.css`.
@@ -35,3 +35,9 @@
 
 ## v0.8.3 typography patch
 Mātrā reader uses the main site font stack, 20px desktop / 17px mobile base size, 1.7em verses, and enlarged syllable tiles. Shared CSS also applies in Piṅgala. No verse data or scansion rules changed.
+
+## v0.8.4 — Vavilla literary supplement (2026-12-16)
+- Source: user-supplied proofread 1944 Vavilla विक्रमार्कचरित्रम् OCR. वृत्तरत्नाकरः, व्रतिमङ्गला and आर्याशतकम् remain principal references; this is supplementary. 345 verse records screened for Āryā-family core. All 25 Gīti and 5 Āryā occurrences extracted. 25 + 4 pass basic counts and gaṇa structure with permitted half-final guru; v-276 fails. v-149 has unresolved sixth-group word boundary; excluded from teaching bank. Variants v-162/v-052 and v-220/v-078 kept together. v-049/v-313 (Viyoginī) also have Vaitālīya cadence, v-291 (Puṣpitāgrā) also Aupacchandasika cadence; v-207 labelled Aupacchandasika passes. 30 unique added examples: 23 Gīti, 3 Āryā, 2 Vaitālīya, 2 Aupacchandasika. 62 shared mātrā examples total; 79 main anthology entries. Original readings/footnotes in VIKRAMA_METRE_AUDIT.md and audit tab. No emendations adopted. Basic group/cadence verification is not full yati/word-boundary or textual certification. Full rare metre screening and full Vratimaṅgalā transcription outstanding.
+- Next: finish primary-source transcription, yati checks (especially v-149) and Āryāśataka examples; then chapter 5. Preserve shared database, source distinctions and large Sanskrit fonts.
+
+Testing: independent Python phoneme-stream scan and existing JavaScript scanner agree on all 30 requested occurrences (including the irregular v-276). All 345 records also screened for three cadence signatures, yielding only the four listed matches. Local Chromium with embedded repository assets: 62 mātrā cards, source filter 30, Gīti filter 23, audit 34, classification exercise reveal/next, main anthology 79 and shared Piṅgala rendering passed; no page errors; one example checked at 390px with zero horizontal overflow. Direct local HTTP access blocked; deployed GitHub Pages not tested.

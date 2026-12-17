@@ -1,0 +1,4 @@
+/* Use the real Devanagari signs, not approximated strokes. */
+.weight-glyph { display:inline-block; min-width:.8em; text-align:center; font-family:'Krishna Sanskrit','Noto Serif Devanagari','Noto Sans Devanagari','Nirmala UI','Mangal',serif; font-size:1.1em; line-height:1.25; font-weight:600; }
+.cell .weight-glyph { display:block; font-size:1.6rem; margin:auto; }
+.mt-tile i .weight-glyph { font-size:1.3em; }

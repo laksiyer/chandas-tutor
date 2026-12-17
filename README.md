@@ -157,3 +157,6 @@ Testing: independent Python phoneme-stream scan and existing JavaScript scanner 
 
 ## v0.9.0 — Chapter 5 working edition
 44 draft sūtra records added to study, visual recall and sequential recall (194 records across five chapters). All Chapter 5 readings, explanations, diagrams and page anchors require full Vratimaṅgalā collation; see CHAPTER5_REVIEW.md. Two supplementary Vavilla verse cards; no complete traditional example transcription yet. Next: verify Chapter 5 and add source verses, then Chapters 6–8.
+
+## v0.9.1 — लघुगुरुचिह्नानि
+Teacher-requested traditional notation throughout: लघुः `।`, गुरुः `ऽ` (वृत्तरत्नाकरः 1.9). Shared display helper, no change to metre classification, data, or source quotations.

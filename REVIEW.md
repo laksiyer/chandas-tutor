@@ -119,3 +119,8 @@ Testing: independent Python phoneme-stream scan and existing JavaScript scanner 
 
 ## v0.9.0 — Chapter 5 working edition
 44 draft sūtra records added to study, visual recall and sequential recall (194 records across five chapters). All Chapter 5 readings, explanations, diagrams and page anchors require full Vratimaṅgalā collation; see CHAPTER5_REVIEW.md. Two supplementary Vavilla verse cards; no complete traditional example transcription yet. Next: verify Chapter 5 and add source verses, then Chapters 6–8.
+
+## v0.9.1 notation correction
+Display glyphs now use U+0964 and U+093D, following direct teacher feedback on Vṛttaratnākara 1.9. Underlying L/G patterns and Sanskrit source texts preserved. This is a presentation correction, not a new metrical audit.
+
+Local Chromium checks (embedded repository assets): all 13 main lessons, weight/mātrā/gaṇa practice modes, analyser renderer, Piṅgala Chapters 1–5 and recall, and all mātrā tabs rendered with no page errors. JS syntax checks passed. Byte comparisons confirm all verse data, chapter data, labs.js and identify.js unchanged from v0.9.0. Live GitHub Pages not tested.

@@ -1,6 +1,6 @@
 # PROJECT_STATUS.md — छन्दोदीपिका
 
-**Checkpoint:** 2026-12-16 | Latest prepared release: **v0.8.4** (mātrā study and example atlas, teacher-review draft). Deployment/working-tree version is not verified. Read AGENTS.md, README.md and REVIEW.md before resuming.
+**Checkpoint:** 2026-12-16 | Latest prepared release: **v0.9.1** (traditional notation correction; Chapter 5 working edition). Deployment/working-tree version is not verified. Read AGENTS.md, README.md and REVIEW.md before resuming.
 
 ## Current implementation
 - Static site: `index.html`, `verses.js` (49-entry classical library), `labs.js`, `identify.js`, `vedic-atlas.js`, `vedic-atlas.css`.
@@ -45,3 +45,8 @@ Testing: independent Python phoneme-stream scan and existing JavaScript scanner 
 
 ## v0.9.0 — Chapter 5 working edition
 44 draft sūtra records added to study, visual recall and sequential recall (194 records across five chapters). All Chapter 5 readings, explanations, diagrams and page anchors require full Vratimaṅgalā collation; see CHAPTER5_REVIEW.md. Two supplementary Vavilla verse cards; no complete traditional example transcription yet. Next: verify Chapter 5 and add source verses, then Chapters 6–8.
+
+## v0.9.1 — Traditional notation
+Teacher feedback: use `।` for laghu and `ऽ` for guru in accordance with वृत्तरत्नाकरः 1.9. Shared notation helper introduced and all current rendering paths updated; preserve these signs in future chapters. No metrical algorithms or verse data changed. Next: Chapter 5 collation and Chapters 6–8 as previously planned.
+
+Local Chromium checks (embedded repository assets): all 13 main lessons, weight/mātrā/gaṇa practice modes, analyser renderer, Piṅgala Chapters 1–5 and recall, and all mātrā tabs rendered with no page errors. JS syntax checks passed. Byte comparisons confirm all verse data, chapter data, labs.js and identify.js unchanged from v0.9.0. Live GitHub Pages not tested.
